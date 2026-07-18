@@ -15,6 +15,7 @@ markers:
   - {type: indent, offset: 0, content: 　　　, id: KR4d0340_krp_173-bkkind1}
   - {type: punctuation, offset: 2, content: (, id: KR4d0340_krp_173-bkkpn1}
   - {type: variant, offset: 2, length: 2, content: 前集, WYG: 上}
+  - {type: voice, offset: 2, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 4, content: ), id: KR4d0340_krp_173-bkkpn2}
   - {type: 'kr:newline', offset: 4, content: '
 
@@ -2867,4 +2868,4 @@ markers:
 
       ', id: KR4d0340_krp_173-bkkkrnewl432}
   back: []
-hash: sha256:8464e868becdbabf34601fbd974dbec0ee2dff747804c9b774f5a8211836c92d
+hash: sha256:94a3f26c75768b365d8a2a2ad1560cab5d6e025e498a1cd93a5939f6b2bedc43

@@ -1273,6 +1273,7 @@ markers:
   - {type: variant, offset: 3047, length: 3, content: 寕卿壬, WYG: 寧鄉墓誌銘}
   - {type: substitution, offset: 3047, original: 寕, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16282}}
   - {type: punctuation, offset: 3049, content: (, id: KR4d0340_krp_151-bkkpn1}
+  - {type: voice, offset: 3049, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 3050, content: ), id: KR4d0340_krp_151-bkkpn2}
   - {type: 'kr:newline', offset: 3050, content: '
 
@@ -1868,6 +1869,7 @@ markers:
   - {type: line-break, offset: 4500, content: '', id: KR4d0340_SBCK_151-12b10}
   - {type: variant, offset: 4504, length: 1, content: 郡, WYG: 縣}
   - {type: punctuation, offset: 4513, content: (, id: KR4d0340_krp_151-bkkpn3}
+  - {type: voice, offset: 4513, length: 7, name: note, id: n2}
   - {type: variant, offset: 4516, length: 1, content: 龜, SBCK: 􅀛}
   - {type: variant, offset: 4518, length: 1, content: 庐, WYG: 廬}
   - {type: substitution, offset: 4518, original: 庐, replacement: 廬, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16563}}
@@ -3011,4 +3013,4 @@ markers:
   - {type: page-break, offset: 7345, content: '', id: KR4d0340_WYG_041-2a, image: WYG1180/WYG1180-0447a.png}
   - {type: page-break, offset: 7345, content: '', id: KR4d0340_WYG_041-2b, image: WYG1180/WYG1180-0447b.png}
   back: []
-hash: sha256:69443823f08a49d889b59869bd1c046b60f1ec7fc3c8c93dc65ce2e93f9a2b09
+hash: sha256:851d2c167c10227317a9753bbe9f20bcb57ecd0fa973b951773aa2a0b116a788

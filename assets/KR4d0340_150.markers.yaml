@@ -345,6 +345,7 @@ markers:
       ', id: KR4d0340_krp_150-bkkkrnewl45}
   - {type: line-break, offset: 768, content: '', id: KR4d0340_SBCK_150-3a02}
   - {type: punctuation, offset: 783, content: (, id: KR4d0340_krp_150-bkkpn1}
+  - {type: voice, offset: 783, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 784, content: ), id: KR4d0340_krp_150-bkkpn2}
   - {type: 'kr:newline', offset: 788, content: '
 
@@ -3050,4 +3051,4 @@ markers:
       ', id: KR4d0340_krp_150-bkkkrnewl426}
   - {type: variant, offset: 7435, length: 0, content: '', WYG: 宋劉克莊撰墓誌銘}
   back: []
-hash: sha256:58b70077bb50e2549b05c5498a896e2e891893e7eb67504f17edb836ad276e3c
+hash: sha256:4baff8cc9d02365c6894db638e1ef5b6b26665739477aa0590a16ae3a20f1b94

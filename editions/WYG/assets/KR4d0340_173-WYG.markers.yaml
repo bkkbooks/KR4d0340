@@ -2032,10 +2032,12 @@ markers:
       ', id: KR4d0340_WYG_173-bkkkrnewl474}
   - {type: line-break, offset: 7770, content: '', id: KR4d0340_WYG_018-3b02}
   - {type: punctuation, offset: 7778, content: (, id: KR4d0340_WYG_173-bkkpn1}
+  - {type: voice, offset: 7778, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 7779, content: /, id: KR4d0340_WYG_173-bkkpn2}
   - {type: punctuation, offset: 7780, content: ), id: KR4d0340_WYG_173-bkkpn3}
   - {type: indent, offset: 7780, content: 　, id: KR4d0340_WYG_173-bkkind17}
   - {type: punctuation, offset: 7790, content: (, id: KR4d0340_WYG_173-bkkpn4}
+  - {type: voice, offset: 7790, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 7791, content: /, id: KR4d0340_WYG_173-bkkpn5}
   - {type: punctuation, offset: 7792, content: ), id: KR4d0340_WYG_173-bkkpn6}
   - {type: 'kr:newline', offset: 7792, content: '
@@ -2055,10 +2057,12 @@ markers:
       ', id: KR4d0340_WYG_173-bkkkrnewl477}
   - {type: line-break, offset: 7830, content: '', id: KR4d0340_WYG_018-3b05}
   - {type: punctuation, offset: 7832, content: (, id: KR4d0340_WYG_173-bkkpn7}
+  - {type: voice, offset: 7832, length: 6, name: note, id: n3}
   - {type: punctuation, offset: 7835, content: /, id: KR4d0340_WYG_173-bkkpn8}
   - {type: punctuation, offset: 7838, content: ), id: KR4d0340_WYG_173-bkkpn9}
   - {type: indent, offset: 7838, content: 　, id: KR4d0340_WYG_173-bkkind22}
   - {type: punctuation, offset: 7848, content: (, id: KR4d0340_WYG_173-bkkpn10}
+  - {type: voice, offset: 7848, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 7849, content: /, id: KR4d0340_WYG_173-bkkpn11}
   - {type: punctuation, offset: 7850, content: ), id: KR4d0340_WYG_173-bkkpn12}
   - {type: indent, offset: 7850, content: 　, id: KR4d0340_WYG_173-bkkind23}
@@ -2100,4 +2104,4 @@ markers:
 
       ', id: KR4d0340_WYG_173-bkkkrnewl485}
   back: []
-hash: sha256:182e5e9543cd3c70a778a71430e5f7f2c990c975d0e34476ed7b2dba7ac7771d
+hash: sha256:ff4dc914ee94e2fd97b80a2b5466c8a72fb9f4ceed2bb6ec0bd34cf98c6c1225

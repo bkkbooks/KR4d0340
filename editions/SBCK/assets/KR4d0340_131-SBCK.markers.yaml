@@ -461,6 +461,7 @@ markers:
       ', id: KR4d0340_SBCK_131-bkkkrnewl107}
   - {type: line-break, offset: 1822, content: '', id: KR4d0340_SBCK_131-5b09}
   - {type: punctuation, offset: 1828, content: (, id: KR4d0340_SBCK_131-bkkpn1}
+  - {type: voice, offset: 1828, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 1829, content: /, id: KR4d0340_SBCK_131-bkkpn2}
   - {type: punctuation, offset: 1830, content: /, id: KR4d0340_SBCK_131-bkkpn3}
   - {type: punctuation, offset: 1833, content: ), id: KR4d0340_SBCK_131-bkkpn4}
@@ -755,16 +756,20 @@ markers:
       ', id: KR4d0340_SBCK_131-bkkkrnewl171}
   - {type: line-break, offset: 2918, content: '', id: KR4d0340_SBCK_131-8b07}
   - {type: punctuation, offset: 2927, content: (, id: KR4d0340_SBCK_131-bkkpn5}
+  - {type: voice, offset: 2927, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 2928, content: ), id: KR4d0340_SBCK_131-bkkpn6}
   - {type: punctuation, offset: 2934, content: (, id: KR4d0340_SBCK_131-bkkpn7}
+  - {type: voice, offset: 2934, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2935, content: ), id: KR4d0340_SBCK_131-bkkpn8}
   - {type: 'kr:newline', offset: 2938, content: '
 
       ', id: KR4d0340_SBCK_131-bkkkrnewl172}
   - {type: line-break, offset: 2938, content: '', id: KR4d0340_SBCK_131-8b08}
   - {type: punctuation, offset: 2941, content: (, id: KR4d0340_SBCK_131-bkkpn9}
+  - {type: voice, offset: 2941, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2942, content: ), id: KR4d0340_SBCK_131-bkkpn10}
   - {type: punctuation, offset: 2948, content: (, id: KR4d0340_SBCK_131-bkkpn11}
+  - {type: voice, offset: 2948, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 2949, content: ), id: KR4d0340_SBCK_131-bkkpn12}
   - {type: 'kr:newline', offset: 2958, content: '
 
@@ -902,4 +907,4 @@ markers:
 
       ', id: KR4d0340_SBCK_131-bkkkrnewl201}
   back: []
-hash: sha256:d1653e55d4e4269375c86b43af125e2416dcfe6d5422722994d46f30c5d033df
+hash: sha256:580e37a28fd26cdd39b80a1d3594d4d91543eca3ae49931c41876e6275355af4

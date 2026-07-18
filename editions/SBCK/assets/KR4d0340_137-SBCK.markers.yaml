@@ -675,6 +675,7 @@ markers:
   - {type: line-break, offset: 2681, content: '', id: KR4d0340_SBCK_137-8a10}
   - {type: indent, offset: 2681, content: 　　, id: KR4d0340_SBCK_137-bkkind15}
   - {type: punctuation, offset: 2683, content: (, id: KR4d0340_SBCK_137-bkkpn1}
+  - {type: voice, offset: 2683, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 2687, content: ), id: KR4d0340_SBCK_137-bkkpn2}
   - {type: 'kr:newline', offset: 2687, content: '
 
@@ -718,6 +719,7 @@ markers:
   - {type: line-break, offset: 2833, content: '', id: KR4d0340_SBCK_137-8b09}
   - {type: indent, offset: 2833, content: 　　, id: KR4d0340_SBCK_137-bkkind16}
   - {type: punctuation, offset: 2835, content: (, id: KR4d0340_SBCK_137-bkkpn3}
+  - {type: voice, offset: 2835, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 2838, content: ), id: KR4d0340_SBCK_137-bkkpn4}
   - {type: 'kr:newline', offset: 2838, content: '
 
@@ -785,6 +787,7 @@ markers:
   - {type: line-break, offset: 3084, content: '', id: KR4d0340_SBCK_137-9b03}
   - {type: indent, offset: 3084, content: 　　, id: KR4d0340_SBCK_137-bkkind17}
   - {type: punctuation, offset: 3085, content: (, id: KR4d0340_SBCK_137-bkkpn5}
+  - {type: voice, offset: 3085, length: 5, name: note, id: n3}
   - {type: punctuation, offset: 3090, content: ), id: KR4d0340_SBCK_137-bkkpn6}
   - {type: 'kr:newline', offset: 3090, content: '
 
@@ -1250,6 +1253,7 @@ markers:
   - {type: line-break, offset: 4936, content: '', id: KR4d0340_SBCK_137-14b06}
   - {type: indent, offset: 4936, content: 　　, id: KR4d0340_SBCK_137-bkkind28}
   - {type: punctuation, offset: 4938, content: (, id: KR4d0340_SBCK_137-bkkpn7}
+  - {type: voice, offset: 4938, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 4941, content: ), id: KR4d0340_SBCK_137-bkkpn8}
   - {type: 'kr:newline', offset: 4941, content: '
 
@@ -1553,4 +1557,4 @@ markers:
 
       ', id: KR4d0340_SBCK_137-bkkkrnewl377}
   back: []
-hash: sha256:cd266d407f200a9f6e7ef46919876a8db12ed95093199b396024000b427846eb
+hash: sha256:998817ec0e34e4f6fa540e81d9b624e3792e5c05619a8aae9ede95a7d4e2bc93

@@ -1010,6 +1010,7 @@ markers:
       ', id: KR4d0340_krp_101-bkkkrnewl163}
   - {type: line-break, offset: 2713, content: '', id: KR4d0340_SBCK_101-8a10}
   - {type: punctuation, offset: 2724, content: (, id: KR4d0340_krp_101-bkkpn1}
+  - {type: voice, offset: 2724, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 2725, content: ), id: KR4d0340_krp_101-bkkpn2}
   - {type: 'kr:newline', offset: 2733, content: '
 
@@ -2526,4 +2527,4 @@ markers:
       ', id: KR4d0340_krp_101-bkkkrnewl385}
   - {type: variant, offset: 6346, length: 0, content: '', WYG: 李白二杜牧一後題慶厯五年季冬卄有九日甘棠院飲散偶作新字是嵗}
   back: []
-hash: sha256:8404bfb7d996e90d29edf82d6fff7578c0609b09279b78e77072e7bb824c8f94
+hash: sha256:9f8e372deb19cb0c9d1aa9f386199f4d11dad852bb7aad7d47dd8c50c048968d

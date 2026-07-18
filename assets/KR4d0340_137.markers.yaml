@@ -1050,6 +1050,7 @@ markers:
   - {type: variant, offset: 2681, length: 0, content: '', WYG: 尚享}
   - {type: punctuation, offset: 2683, content: (, id: KR4d0340_krp_137-bkkpn1}
   - {type: variant, offset: 2683, length: 1, content: 又, WYG: 崔相文}
+  - {type: voice, offset: 2683, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 2687, content: ), id: KR4d0340_krp_137-bkkpn2}
   - {type: 'kr:newline', offset: 2687, content: '
 
@@ -1120,6 +1121,7 @@ markers:
   - {type: substitution, offset: 2833, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 2835, content: (, id: KR4d0340_krp_137-bkkpn3}
   - {type: variant, offset: 2835, length: 0, content: '', WYG: 文}
+  - {type: voice, offset: 2835, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 2838, content: ), id: KR4d0340_krp_137-bkkpn4}
   - {type: 'kr:newline', offset: 2838, content: '
 
@@ -1216,6 +1218,7 @@ markers:
   - {type: variant, offset: 3084, length: 1, content: 又, WYG: 路祭黃市舶文}
   - {type: page-break, offset: 3084, content: '', id: KR4d0340_WYG_034-10b, image: WYG1180/WYG1180-0369b.png}
   - {type: punctuation, offset: 3085, content: (, id: KR4d0340_krp_137-bkkpn5}
+  - {type: voice, offset: 3085, length: 5, name: note, id: n3}
   - {type: variant, offset: 3088, length: 2, content: 路祭, WYG: ''}
   - {type: punctuation, offset: 3090, content: ), id: KR4d0340_krp_137-bkkpn6}
   - {type: 'kr:newline', offset: 3090, content: '
@@ -1999,6 +2002,7 @@ markers:
   - {type: indent, offset: 4936, content: 　　, id: KR4d0340_krp_137-bkkind28}
   - {type: variant, offset: 4936, length: 0, content: '', WYG: 祭}
   - {type: punctuation, offset: 4938, content: (, id: KR4d0340_krp_137-bkkpn7}
+  - {type: voice, offset: 4938, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 4941, content: ), id: KR4d0340_krp_137-bkkpn8}
   - {type: 'kr:newline', offset: 4941, content: '
 
@@ -2522,4 +2526,4 @@ markers:
 
       ', id: KR4d0340_krp_137-bkkkrnewl377}
   back: []
-hash: sha256:b41f2d77b117d322d8656f32dda9ad37a56b61720b5eec0c1b36b6376bac5e9b
+hash: sha256:ac3039ee67f4e8b663c4b08eb3ef38492043f36d642bbdd6524c0004d163e718

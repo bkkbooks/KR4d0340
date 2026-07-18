@@ -702,6 +702,7 @@ markers:
   - {type: line-break, offset: 1680, content: '', id: KR4d0340_SBCK_100-5b04}
   - {type: indent, offset: 1680, content: 　　　, id: KR4d0340_krp_100-bkkind9}
   - {type: punctuation, offset: 1683, content: (, id: KR4d0340_krp_100-bkkpn1}
+  - {type: voice, offset: 1683, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1684, content: ), id: KR4d0340_krp_100-bkkpn2}
   - {type: 'kr:newline', offset: 1686, content: '
 
@@ -1431,6 +1432,7 @@ markers:
       ', id: KR4d0340_krp_100-bkkkrnewl226}
   - {type: line-break, offset: 3734, content: '', id: KR4d0340_SBCK_100-11a07}
   - {type: punctuation, offset: 3736, content: (, id: KR4d0340_krp_100-bkkpn3}
+  - {type: voice, offset: 3736, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 3737, content: ), id: KR4d0340_krp_100-bkkpn4}
   - {type: variant, offset: 3746, length: 100, content: 所先朝歲賜祠牒以助廪稍後不復賜顓責之令民力殚而根本不暇恤吏才竭而智巧無所施宗室俸為之也臣愚謹上其事尚書請復歲賜以紓泉民詔與其半其年上始親政復可前奏歲賜百牒如紹興故事七宫數千口之聚莫不歡呼抃舞稽首北闕祝, WYG: 精粹蹈}
   - {type: variant, offset: 3749, length: 1, content: 歲, SBCK: 􅀊}
@@ -1444,6 +1446,7 @@ markers:
       ', id: KR4d0340_krp_100-bkkkrnewl228}
   - {type: line-break, offset: 3774, content: '', id: KR4d0340_SBCK_100-11a09}
   - {type: punctuation, offset: 3789, content: (, id: KR4d0340_krp_100-bkkpn5}
+  - {type: voice, offset: 3789, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 3790, content: ), id: KR4d0340_krp_100-bkkpn6}
   - {type: 'kr:newline', offset: 3794, content: '
 
@@ -1476,6 +1479,7 @@ markers:
   - {type: page-break, offset: 3855, content: '', id: KR4d0340_WYG_027-13a, image: WYG1180/WYG1180-0289c.png}
   - {type: substitution, offset: 3855, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20745}}
   - {type: punctuation, offset: 3857, content: (, id: KR4d0340_krp_100-bkkpn7}
+  - {type: voice, offset: 3857, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 3858, content: ), id: KR4d0340_krp_100-bkkpn8}
   - {type: variant, offset: 3858, length: 0, content: '', WYG: 祁國内則寢斜封}
   - {type: variant, offset: 3859, length: 0, content: '', WYG: 請謁外則}
@@ -1512,6 +1516,7 @@ markers:
   - {type: line-break, offset: 3953, content: '', id: KR4d0340_SBCK_100-11b08}
   - {type: substitution, offset: 3957, original: 叡, replacement: 睿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18643}}
   - {type: punctuation, offset: 3967, content: (, id: KR4d0340_krp_100-bkkpn9}
+  - {type: voice, offset: 3967, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 3968, content: ), id: KR4d0340_krp_100-bkkpn10}
   - {type: 'kr:newline', offset: 3973, content: '
 
@@ -2302,6 +2307,7 @@ markers:
   - {type: variant, offset: 5824, length: 1, content: 監, SBCK: 􅁥}
   - {type: substitution, offset: 5827, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 5828, content: (, id: KR4d0340_krp_100-bkkpn11}
+  - {type: voice, offset: 5828, length: 4, name: note, id: n6}
   - {type: punctuation, offset: 5832, content: ), id: KR4d0340_krp_100-bkkpn12}
   - {type: 'kr:newline', offset: 5832, content: '
 
@@ -2539,4 +2545,4 @@ markers:
 
       ', id: KR4d0340_krp_100-bkkkrnewl400}
   back: []
-hash: sha256:6cc73165a49bb1ebc2fb378f437a8d7ddc731268855aed7ed36bdef9641ab2b9
+hash: sha256:775299c5902c47d7df55fb6dbc4facae89dc0afb2645158e7851847978b5204d

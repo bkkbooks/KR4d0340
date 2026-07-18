@@ -14,6 +14,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR4d0340_SBCK_176-1a02}
   - {type: indent, offset: 0, content: 　　　, id: KR4d0340_krp_176-bkkind1}
   - {type: punctuation, offset: 2, content: (, id: KR4d0340_krp_176-bkkpn1}
+  - {type: voice, offset: 2, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 4, content: ), id: KR4d0340_krp_176-bkkpn2}
   - {type: 'kr:newline', offset: 4, content: '
 
@@ -1227,6 +1228,7 @@ markers:
       ', id: KR4d0340_krp_176-bkkkrnewl229}
   - {type: line-break, offset: 3774, content: '', id: KR4d0340_SBCK_176-11a05}
   - {type: punctuation, offset: 3776, content: (, id: KR4d0340_krp_176-bkkpn3}
+  - {type: voice, offset: 3776, length: 11, name: note, id: n2}
   - {type: substitution, offset: 3778, original: 夣, replacement: 夢, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19960}}
   - {type: punctuation, offset: 3782, content: /, id: KR4d0340_krp_176-bkkpn4}
   - {type: punctuation, offset: 3787, content: ), id: KR4d0340_krp_176-bkkpn5}
@@ -1667,6 +1669,7 @@ markers:
       ', id: KR4d0340_krp_176-bkkkrnewl308}
   - {type: line-break, offset: 5108, content: '', id: KR4d0340_SBCK_176-14b05}
   - {type: punctuation, offset: 5114, content: (, id: KR4d0340_krp_176-bkkpn6}
+  - {type: voice, offset: 5114, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 5115, content: ), id: KR4d0340_krp_176-bkkpn7}
   - {type: substitution, offset: 5116, original: 熈, replacement: 熙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17668}}
   - {type: substitution, offset: 5121, original: 寕, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16282}}
@@ -2139,4 +2142,4 @@ markers:
 
       ', id: KR4d0340_krp_176-bkkkrnewl397}
   back: []
-hash: sha256:ed729acf8b8c810c63bfe8693e55e442ce6bb3922ac68d8603373d20f53f6e8d
+hash: sha256:ab4d2e45944c35590cd9d1496a41ba0926b9b841ed5f6f460fd2d8e7410e87b7

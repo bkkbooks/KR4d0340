@@ -35,6 +35,7 @@ markers:
   - {type: line-break, offset: 48, content: '', id: KR4d0340_SBCK_194-1a06}
   - {type: indent, offset: 48, content: 　　, id: KR4d0340_krp_194-bkkind5}
   - {type: punctuation, offset: 50, content: (, id: KR4d0340_krp_194-bkkpn1}
+  - {type: voice, offset: 50, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 51, content: ), id: KR4d0340_krp_194-bkkpn2}
   - {type: 'kr:newline', offset: 55, content: '
 
@@ -54,6 +55,7 @@ markers:
   - {type: line-break, offset: 66, content: '', id: KR4d0340_SBCK_194-1a09}
   - {type: indent, offset: 66, content: 　　　, id: KR4d0340_krp_194-bkkind8}
   - {type: punctuation, offset: 67, content: (, id: KR4d0340_krp_194-bkkpn3}
+  - {type: voice, offset: 67, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 68, content: ), id: KR4d0340_krp_194-bkkpn4}
   - {type: variant, offset: 74, length: 1, content: 郎, SBCK: 􅀰}
   - {type: substitution, offset: 75, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20807}}
@@ -77,6 +79,7 @@ markers:
   - {type: line-break, offset: 92, content: '', id: KR4d0340_SBCK_194-1b02}
   - {type: indent, offset: 92, content: 　　　, id: KR4d0340_krp_194-bkkind11}
   - {type: punctuation, offset: 93, content: (, id: KR4d0340_krp_194-bkkpn5}
+  - {type: voice, offset: 93, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 95, content: ), id: KR4d0340_krp_194-bkkpn6}
   - {type: substitution, offset: 103, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20807}}
   - {type: 'kr:newline', offset: 107, content: '
@@ -2103,4 +2106,4 @@ markers:
 
       ', id: KR4d0340_krp_194-bkkkrnewl426}
   back: []
-hash: sha256:354c50ec364c97046f1e0c485edee92b229f2fc1b86b886851581b25ae7a4d83
+hash: sha256:c2fe30d5934efd36e65b5361b5c12ca13c31fb8880ac0c343e64115ecb62424b

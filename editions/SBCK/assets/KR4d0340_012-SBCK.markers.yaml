@@ -482,6 +482,7 @@ markers:
       ', id: KR4d0340_SBCK_012-bkkkrnewl110}
   - {type: line-break, offset: 994, content: '', id: KR4d0340_SBCK_012-6a01}
   - {type: punctuation, offset: 1002, content: (, id: KR4d0340_SBCK_012-bkkpn1}
+  - {type: voice, offset: 1002, length: 12, name: note, id: n1}
   - {type: punctuation, offset: 1008, content: /, id: KR4d0340_SBCK_012-bkkpn2}
   - {type: punctuation, offset: 1014, content: ), id: KR4d0340_SBCK_012-bkkpn3}
   - {type: 'kr:newline', offset: 1014, content: '
@@ -861,6 +862,7 @@ markers:
       ', id: KR4d0340_SBCK_012-bkkkrnewl195}
   - {type: line-break, offset: 1838, content: '', id: KR4d0340_SBCK_012-9b09}
   - {type: punctuation, offset: 1838, content: (, id: KR4d0340_SBCK_012-bkkpn4}
+  - {type: voice, offset: 1838, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 1840, content: /, id: KR4d0340_SBCK_012-bkkpn5}
   - {type: punctuation, offset: 1841, content: ), id: KR4d0340_SBCK_012-bkkpn6}
   - {type: 'kr:newline', offset: 1841, content: '
@@ -984,6 +986,7 @@ markers:
   - {type: line-break, offset: 2190, content: '', id: KR4d0340_SBCK_012-11a04}
   - {type: indent, offset: 2190, content: 　　　, id: KR4d0340_SBCK_012-bkkind78}
   - {type: punctuation, offset: 2194, content: (, id: KR4d0340_SBCK_012-bkkpn7}
+  - {type: voice, offset: 2194, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2198, content: ), id: KR4d0340_SBCK_012-bkkpn8}
   - {type: 'kr:newline', offset: 2198, content: '
 
@@ -1003,6 +1006,7 @@ markers:
   - {type: line-break, offset: 2254, content: '', id: KR4d0340_SBCK_012-11a08}
   - {type: indent, offset: 2254, content: 　　　, id: KR4d0340_SBCK_012-bkkind79}
   - {type: punctuation, offset: 2258, content: (, id: KR4d0340_SBCK_012-bkkpn9}
+  - {type: voice, offset: 2258, length: 3, name: note, id: n4}
   - {type: punctuation, offset: 2261, content: ), id: KR4d0340_SBCK_012-bkkpn10}
   - {type: 'kr:newline', offset: 2261, content: '
 
@@ -1419,4 +1423,4 @@ markers:
 
       ', id: KR4d0340_SBCK_012-bkkkrnewl325}
   back: []
-hash: sha256:13971aef74bdb749f2deb4849561a3d035567a037c691d474e5138e8e3e183c0
+hash: sha256:b3b7a558f93f32c8bb64975f80e559b269dd49ae43b5e641f6f03ea62c2d48c3

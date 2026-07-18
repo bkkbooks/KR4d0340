@@ -253,6 +253,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR4d0340_SBCK_081-1a02}
   - {type: indent, offset: 0, content: 　, id: KR4d0340_krp_081-bkkind1}
   - {type: punctuation, offset: 4, content: (, id: KR4d0340_krp_081-bkkpn1}
+  - {type: voice, offset: 4, length: 4, name: note, id: n1}
   - {type: variant, offset: 6, length: 1, content: 狀, SBCK: 􅃺}
   - {type: punctuation, offset: 8, content: ), id: KR4d0340_krp_081-bkkpn2}
   - {type: 'kr:newline', offset: 8, content: '
@@ -277,6 +278,7 @@ markers:
   - {type: line-break, offset: 37, content: '', id: KR4d0340_SBCK_081-1a05}
   - {type: indent, offset: 37, content: 　, id: KR4d0340_krp_081-bkkind4}
   - {type: punctuation, offset: 40, content: (, id: KR4d0340_krp_081-bkkpn3}
+  - {type: voice, offset: 40, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 41, content: ), id: KR4d0340_krp_081-bkkpn4}
   - {type: substitution, offset: 46, original: 湏, replacement: 須, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19834}}
   - {type: 'kr:newline', offset: 51, content: '
@@ -296,12 +298,14 @@ markers:
   - {type: variant, offset: 82, length: 52, content: 聞九韶已為䑓臣所劾罷郡臣等若可以巳又恐妨同除諸人黽勉書黄未發間訪外議皆謂罪罰未當罪盖其人不孝不義不仁不亷, WYG: 國内}
   - {type: substitution, offset: 87, original: 䑓, replacement: 臺, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20173}}
   - {type: punctuation, offset: 88, content: (, id: KR4d0340_krp_081-bkkpn5}
+  - {type: voice, offset: 88, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 89, content: ), id: KR4d0340_krp_081-bkkpn6}
   - {type: 'kr:newline', offset: 91, content: '
 
       ', id: KR4d0340_krp_081-bkkkrnewl7}
   - {type: line-break, offset: 91, content: '', id: KR4d0340_SBCK_081-1a08}
   - {type: punctuation, offset: 93, content: (, id: KR4d0340_krp_081-bkkpn7}
+  - {type: voice, offset: 93, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 94, content: ), id: KR4d0340_krp_081-bkkpn8}
   - {type: substitution, offset: 109, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: 'kr:newline', offset: 111, content: '
@@ -317,6 +321,7 @@ markers:
   - {type: variant, offset: 137, length: 2, content: 載丹, WYG: ''}
   - {type: punctuation, offset: 140, content: (, id: KR4d0340_krp_081-bkkpn9}
   - {type: variant, offset: 140, length: 7, content: 臣等不復縷數姑, WYG: 之}
+  - {type: voice, offset: 140, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 141, content: ), id: KR4d0340_krp_081-bkkpn10}
   - {type: variant, offset: 148, length: 0, content: '', WYG: 諗}
   - {type: variant, offset: 149, length: 26, content: 省舊牘考之去秋有江東議幙之除首遭駁論其冬又除農丞前去, WYG: 人云端}
@@ -629,6 +634,7 @@ markers:
   - {type: variant, offset: 497, length: 53, content: 懲創而不覆出爲惡乎臣等欲望聖㫁將九韶更加鎸黜屏之逺郡以懲凶頑以快公論庻使今後被䑓諫論列給舍繳駁得罪未久之人, WYG: 謂夾漈先生者余謝}
   - {type: substitution, offset: 503, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 506, content: (, id: KR4d0340_krp_081-bkkpn11}
+  - {type: voice, offset: 506, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 507, content: ), id: KR4d0340_krp_081-bkkpn12}
   - {type: 'kr:newline', offset: 510, content: '
 
@@ -658,6 +664,7 @@ markers:
   - {type: line-break, offset: 569, content: '', id: KR4d0340_SBCK_081-2b02}
   - {type: substitution, offset: 579, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 580, content: (, id: KR4d0340_krp_081-bkkpn13}
+  - {type: voice, offset: 580, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 581, content: ), id: KR4d0340_krp_081-bkkpn14}
   - {type: 'kr:newline', offset: 589, content: '
 
@@ -677,6 +684,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl37}
   - {type: line-break, offset: 597, content: '', id: KR4d0340_SBCK_081-2b05}
   - {type: punctuation, offset: 597, content: (, id: KR4d0340_krp_081-bkkpn15}
+  - {type: voice, offset: 597, length: 1, name: note, id: n8}
   - {type: punctuation, offset: 598, content: ), id: KR4d0340_krp_081-bkkpn16}
   - {type: substitution, offset: 608, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: substitution, offset: 610, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
@@ -687,6 +695,7 @@ markers:
   - {type: indent, offset: 616, content: 　, id: KR4d0340_krp_081-bkkind9}
   - {type: substitution, offset: 620, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 622, content: (, id: KR4d0340_krp_081-bkkpn17}
+  - {type: voice, offset: 622, length: 1, name: note, id: n9}
   - {type: punctuation, offset: 623, content: ), id: KR4d0340_krp_081-bkkpn18}
   - {type: 'kr:newline', offset: 635, content: '
 
@@ -730,6 +739,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl45}
   - {type: line-break, offset: 691, content: '', id: KR4d0340_SBCK_081-3a02}
   - {type: punctuation, offset: 692, content: (, id: KR4d0340_krp_081-bkkpn19}
+  - {type: voice, offset: 692, length: 1, name: note, id: n10}
   - {type: punctuation, offset: 693, content: ), id: KR4d0340_krp_081-bkkpn20}
   - {type: variant, offset: 693, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 711, content: '
@@ -852,6 +862,7 @@ markers:
   - {type: line-break, offset: 852, content: '', id: KR4d0340_SBCK_081-3b01}
   - {type: indent, offset: 852, content: 　, id: KR4d0340_krp_081-bkkind20}
   - {type: punctuation, offset: 853, content: (, id: KR4d0340_krp_081-bkkpn21}
+  - {type: voice, offset: 853, length: 1, name: note, id: n11}
   - {type: punctuation, offset: 854, content: ), id: KR4d0340_krp_081-bkkpn22}
   - {type: substitution, offset: 856, original: 湏, replacement: 須, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19834}}
   - {type: 'kr:newline', offset: 861, content: '
@@ -859,6 +870,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl56}
   - {type: line-break, offset: 861, content: '', id: KR4d0340_SBCK_081-3b02}
   - {type: punctuation, offset: 862, content: (, id: KR4d0340_krp_081-bkkpn23}
+  - {type: voice, offset: 862, length: 1, name: note, id: n12}
   - {type: punctuation, offset: 863, content: ), id: KR4d0340_krp_081-bkkpn24}
   - {type: variant, offset: 863, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 881, content: '
@@ -935,6 +947,7 @@ markers:
   - {type: variant, offset: 987, length: 119, content: 録黄臣雖僉名未敢書行謹録奏聞㐲侯勅㫖貼黄臣點對同黄内劉宗申羗知萬安軍契勘宗申係右選人羗除合属下四房欲乞照舊格例改送下四房書行併候勅㫖繳令狐震已辟羗知象州奏狀准中書門下省送到録黄一道為辟差令狐震已知象州填見闕湏至奏聞者右臣竊見象州荆蠻韃蹂踐, WYG: 陽城元結}
   - {type: substitution, offset: 988, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 989, content: (, id: KR4d0340_krp_081-bkkpn25}
+  - {type: voice, offset: 989, length: 1, name: note, id: n13}
   - {type: punctuation, offset: 990, content: ), id: KR4d0340_krp_081-bkkpn26}
   - {type: 'kr:newline', offset: 997, content: '
 
@@ -959,6 +972,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl66}
   - {type: line-break, offset: 1007, content: '', id: KR4d0340_SBCK_081-4a01}
   - {type: punctuation, offset: 1007, content: (, id: KR4d0340_krp_081-bkkpn27}
+  - {type: voice, offset: 1007, length: 1, name: note, id: n14}
   - {type: punctuation, offset: 1008, content: ), id: KR4d0340_krp_081-bkkpn28}
   - {type: variant, offset: 1008, length: 1, content: 點, SBCK: 􅀧}
   - {type: substitution, offset: 1011, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
@@ -1037,6 +1051,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl79}
   - {type: line-break, offset: 1214, content: '', id: KR4d0340_SBCK_081-4b03}
   - {type: punctuation, offset: 1227, content: (, id: KR4d0340_krp_081-bkkpn29}
+  - {type: voice, offset: 1227, length: 1, name: note, id: n15}
   - {type: punctuation, offset: 1228, content: ), id: KR4d0340_krp_081-bkkpn30}
   - {type: indent, offset: 1231, content: 　, id: KR4d0340_krp_081-bkkind32}
   - {type: substitution, offset: 1232, original: 㫁, replacement: 斷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20030}}
@@ -1049,6 +1064,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl81}
   - {type: line-break, offset: 1253, content: '', id: KR4d0340_SBCK_081-4b05}
   - {type: punctuation, offset: 1254, content: (, id: KR4d0340_krp_081-bkkpn31}
+  - {type: voice, offset: 1254, length: 1, name: note, id: n16}
   - {type: punctuation, offset: 1255, content: ), id: KR4d0340_krp_081-bkkpn32}
   - {type: indent, offset: 1268, content: 　, id: KR4d0340_krp_081-bkkind33}
   - {type: substitution, offset: 1268, original: 勅, replacement: 敕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20718}}
@@ -1070,6 +1086,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl84}
   - {type: line-break, offset: 1300, content: '', id: KR4d0340_SBCK_081-4b08}
   - {type: punctuation, offset: 1302, content: (, id: KR4d0340_krp_081-bkkpn33}
+  - {type: voice, offset: 1302, length: 1, name: note, id: n17}
   - {type: punctuation, offset: 1303, content: ), id: KR4d0340_krp_081-bkkpn34}
   - {type: substitution, offset: 1305, original: 湏, replacement: 須, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19834}}
   - {type: 'kr:newline', offset: 1310, content: '
@@ -1077,6 +1094,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl85}
   - {type: line-break, offset: 1310, content: '', id: KR4d0340_SBCK_081-4b09}
   - {type: punctuation, offset: 1311, content: (, id: KR4d0340_krp_081-bkkpn35}
+  - {type: voice, offset: 1311, length: 1, name: note, id: n18}
   - {type: punctuation, offset: 1312, content: ), id: KR4d0340_krp_081-bkkpn36}
   - {type: variant, offset: 1312, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 1330, content: '
@@ -1084,6 +1102,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl86}
   - {type: line-break, offset: 1330, content: '', id: KR4d0340_SBCK_081-4b10}
   - {type: punctuation, offset: 1336, content: (, id: KR4d0340_krp_081-bkkpn37}
+  - {type: voice, offset: 1336, length: 1, name: note, id: n19}
   - {type: punctuation, offset: 1337, content: ), id: KR4d0340_krp_081-bkkpn38}
   - {type: variant, offset: 1337, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 1350, content: '
@@ -1104,8 +1123,10 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl90}
   - {type: line-break, offset: 1390, content: '', id: KR4d0340_SBCK_081-5a03}
   - {type: punctuation, offset: 1390, content: (, id: KR4d0340_krp_081-bkkpn39}
+  - {type: voice, offset: 1390, length: 1, name: note, id: n20}
   - {type: punctuation, offset: 1391, content: ), id: KR4d0340_krp_081-bkkpn40}
   - {type: punctuation, offset: 1393, content: (, id: KR4d0340_krp_081-bkkpn41}
+  - {type: voice, offset: 1393, length: 1, name: note, id: n21}
   - {type: punctuation, offset: 1394, content: ), id: KR4d0340_krp_081-bkkpn42}
   - {type: 'kr:newline', offset: 1411, content: '
 
@@ -1188,6 +1209,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl99}
   - {type: line-break, offset: 1550, content: '', id: KR4d0340_SBCK_081-5b01}
   - {type: punctuation, offset: 1558, content: (, id: KR4d0340_krp_081-bkkpn43}
+  - {type: voice, offset: 1558, length: 1, name: note, id: n22}
   - {type: punctuation, offset: 1559, content: ), id: KR4d0340_krp_081-bkkpn44}
   - {type: 'kr:newline', offset: 1570, content: '
 
@@ -1342,6 +1364,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl112}
   - {type: line-break, offset: 1761, content: '', id: KR4d0340_SBCK_081-6a03}
   - {type: punctuation, offset: 1761, content: (, id: KR4d0340_krp_081-bkkpn45}
+  - {type: voice, offset: 1761, length: 1, name: note, id: n23}
   - {type: punctuation, offset: 1762, content: ), id: KR4d0340_krp_081-bkkpn46}
   - {type: variant, offset: 1770, length: 93, content: 内同黄吳勢卿趙日起欲乞别行給黄令臣書行謹連粘隨狀繳奏以聞伏候勑㫖繳李桂監察御史兼崇政殿説書奏狀准中書門下省送到録黄一道為李桂除監察御史兼崇政殿説書令臣撰述湏至奏聞者右臣自辛亥以後屏居田里, WYG: 箕翼紀勛績於旂常某流落}
   - {type: substitution, offset: 1770, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
@@ -1564,6 +1587,7 @@ markers:
   - {type: line-break, offset: 2237, content: '', id: KR4d0340_SBCK_081-7a09}
   - {type: indent, offset: 2237, content: 　　　, id: KR4d0340_krp_081-bkkind53}
   - {type: punctuation, offset: 2239, content: (, id: KR4d0340_krp_081-bkkpn47}
+  - {type: voice, offset: 2239, length: 9, name: note, id: n24}
   - {type: punctuation, offset: 2244, content: /, id: KR4d0340_krp_081-bkkpn48}
   - {type: punctuation, offset: 2248, content: ), id: KR4d0340_krp_081-bkkpn49}
   - {type: 'kr:newline', offset: 2248, content: '
@@ -1604,6 +1628,7 @@ markers:
   - {type: page-break, offset: 2307, content: '', id: KR4d0340_WYG_028-3a, image: WYG1180/WYG1180-0296c.png}
   - {type: variant, offset: 2308, length: 7, content: 尚且以元老重臣, WYG: 墓道征西之題向非吾相之猶天誰與鯫生而}
   - {type: punctuation, offset: 2314, content: (, id: KR4d0340_krp_081-bkkpn50}
+  - {type: voice, offset: 2314, length: 1, name: note, id: n25}
   - {type: punctuation, offset: 2315, content: ), id: KR4d0340_krp_081-bkkpn51}
   - {type: variant, offset: 2316, length: 0, content: '', WYG: 地兹盖伏遇某官衛武公}
   - {type: variant, offset: 2317, length: 10, content: 况今黠虜逆雛狡謀叵測, WYG: 抑魯儀休之亷陛下諒其至公血誠海内目為鉅人長徳上道揆下法守國之}
@@ -1677,6 +1702,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl154}
   - {type: line-break, offset: 2464, content: '', id: KR4d0340_SBCK_081-8a01}
   - {type: punctuation, offset: 2471, content: (, id: KR4d0340_krp_081-bkkpn52}
+  - {type: voice, offset: 2471, length: 1, name: note, id: n26}
   - {type: punctuation, offset: 2472, content: ), id: KR4d0340_krp_081-bkkpn53}
   - {type: 'kr:newline', offset: 2484, content: '
 
@@ -1702,6 +1728,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl159}
   - {type: line-break, offset: 2564, content: '', id: KR4d0340_SBCK_081-8a06}
   - {type: punctuation, offset: 2566, content: (, id: KR4d0340_krp_081-bkkpn54}
+  - {type: voice, offset: 2566, length: 1, name: note, id: n27}
   - {type: punctuation, offset: 2567, content: ), id: KR4d0340_krp_081-bkkpn55}
   - {type: indent, offset: 2576, content: 　, id: KR4d0340_krp_081-bkkind58}
   - {type: 'kr:newline', offset: 2583, content: '
@@ -1741,6 +1768,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl165}
   - {type: line-break, offset: 2661, content: '', id: KR4d0340_SBCK_081-8b01}
   - {type: punctuation, offset: 2665, content: (, id: KR4d0340_krp_081-bkkpn56}
+  - {type: voice, offset: 2665, length: 1, name: note, id: n28}
   - {type: punctuation, offset: 2666, content: ), id: KR4d0340_krp_081-bkkpn57}
   - {type: substitution, offset: 2677, original: 冐, replacement: 冒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16910}}
   - {type: indent, offset: 2679, content: 　, id: KR4d0340_krp_081-bkkind61}
@@ -1757,6 +1785,7 @@ markers:
   - {type: indent, offset: 2691, content: 　　, id: KR4d0340_krp_081-bkkind62}
   - {type: punctuation, offset: 2695, content: (, id: KR4d0340_krp_081-bkkpn58}
   - {type: variant, offset: 2695, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 2695, length: 10, name: note, id: n29}
   - {type: punctuation, offset: 2700, content: /, id: KR4d0340_krp_081-bkkpn59}
   - {type: substitution, offset: 2701, original: 仝, replacement: 同, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16340}}
   - {type: punctuation, offset: 2705, content: ), id: KR4d0340_krp_081-bkkpn60}
@@ -1765,6 +1794,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl168}
   - {type: line-break, offset: 2705, content: '', id: KR4d0340_SBCK_081-8b04}
   - {type: punctuation, offset: 2706, content: (, id: KR4d0340_krp_081-bkkpn61}
+  - {type: voice, offset: 2706, length: 1, name: note, id: n30}
   - {type: punctuation, offset: 2707, content: ), id: KR4d0340_krp_081-bkkpn62}
   - {type: indent, offset: 2709, content: 　, id: KR4d0340_krp_081-bkkind63}
   - {type: substitution, offset: 2720, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
@@ -1780,6 +1810,7 @@ markers:
   - {type: line-break, offset: 2744, content: '', id: KR4d0340_SBCK_081-8b06}
   - {type: substitution, offset: 2751, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
   - {type: punctuation, offset: 2755, content: (, id: KR4d0340_krp_081-bkkpn63}
+  - {type: voice, offset: 2755, length: 1, name: note, id: n31}
   - {type: punctuation, offset: 2756, content: ), id: KR4d0340_krp_081-bkkpn64}
   - {type: 'kr:newline', offset: 2764, content: '
 
@@ -1839,6 +1870,7 @@ markers:
   - {type: indent, offset: 2889, content: 　　, id: KR4d0340_krp_081-bkkind70}
   - {type: punctuation, offset: 2893, content: (, id: KR4d0340_krp_081-bkkpn65}
   - {type: variant, offset: 2893, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 2893, length: 9, name: note, id: n32}
   - {type: punctuation, offset: 2898, content: /, id: KR4d0340_krp_081-bkkpn66}
   - {type: punctuation, offset: 2902, content: ), id: KR4d0340_krp_081-bkkpn67}
   - {type: 'kr:newline', offset: 2902, content: '
@@ -1846,6 +1878,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl181}
   - {type: line-break, offset: 2902, content: '', id: KR4d0340_SBCK_081-9a06}
   - {type: punctuation, offset: 2903, content: (, id: KR4d0340_krp_081-bkkpn68}
+  - {type: voice, offset: 2903, length: 1, name: note, id: n33}
   - {type: punctuation, offset: 2904, content: ), id: KR4d0340_krp_081-bkkpn69}
   - {type: 'kr:newline', offset: 2922, content: '
 
@@ -1864,6 +1897,7 @@ markers:
   - {type: line-break, offset: 2961, content: '', id: KR4d0340_SBCK_081-9a09}
   - {type: substitution, offset: 2961, original: 鍳, replacement: 鑒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17585}}
   - {type: punctuation, offset: 2973, content: (, id: KR4d0340_krp_081-bkkpn70}
+  - {type: voice, offset: 2973, length: 1, name: note, id: n34}
   - {type: punctuation, offset: 2974, content: ), id: KR4d0340_krp_081-bkkpn71}
   - {type: 'kr:newline', offset: 2981, content: '
 
@@ -1910,6 +1944,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl193}
   - {type: line-break, offset: 3118, content: '', id: KR4d0340_SBCK_081-9b07}
   - {type: punctuation, offset: 3129, content: (, id: KR4d0340_krp_081-bkkpn72}
+  - {type: voice, offset: 3129, length: 1, name: note, id: n35}
   - {type: punctuation, offset: 3130, content: ), id: KR4d0340_krp_081-bkkpn73}
   - {type: variant, offset: 3131, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 3138, content: '
@@ -1925,6 +1960,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl196}
   - {type: line-break, offset: 3178, content: '', id: KR4d0340_SBCK_081-9b10}
   - {type: punctuation, offset: 3181, content: (, id: KR4d0340_krp_081-bkkpn74}
+  - {type: voice, offset: 3181, length: 1, name: note, id: n36}
   - {type: punctuation, offset: 3182, content: ), id: KR4d0340_krp_081-bkkpn75}
   - {type: indent, offset: 3186, content: 　, id: KR4d0340_krp_081-bkkind74}
   - {type: 'kr:newline', offset: 3197, content: '
@@ -1951,6 +1987,7 @@ markers:
   - {type: line-break, offset: 3236, content: '', id: KR4d0340_SBCK_081-10a03}
   - {type: substitution, offset: 3241, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
   - {type: punctuation, offset: 3242, content: (, id: KR4d0340_krp_081-bkkpn76}
+  - {type: voice, offset: 3242, length: 1, name: note, id: n37}
   - {type: punctuation, offset: 3243, content: ), id: KR4d0340_krp_081-bkkpn77}
   - {type: substitution, offset: 3245, original: 䝉, replacement: 蒙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-4689}}
   - {type: indent, offset: 3246, content: 　, id: KR4d0340_krp_081-bkkind76}
@@ -1974,6 +2011,7 @@ markers:
   - {type: substitution, offset: 3284, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20168}}
   - {type: punctuation, offset: 3289, content: (, id: KR4d0340_krp_081-bkkpn78}
   - {type: variant, offset: 3289, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 3289, length: 4, name: note, id: n38}
   - {type: punctuation, offset: 3292, content: ), id: KR4d0340_krp_081-bkkpn79}
   - {type: 'kr:newline', offset: 3292, content: '
 
@@ -1989,6 +2027,7 @@ markers:
   - {type: indent, offset: 3311, content: 　, id: KR4d0340_krp_081-bkkind80}
   - {type: substitution, offset: 3313, original: 准, replacement: 準, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17193}}
   - {type: punctuation, offset: 3318, content: (, id: KR4d0340_krp_081-bkkpn82}
+  - {type: voice, offset: 3318, length: 1, name: note, id: n39}
   - {type: punctuation, offset: 3319, content: ), id: KR4d0340_krp_081-bkkpn83}
   - {type: 'kr:newline', offset: 3330, content: '
 
@@ -2004,6 +2043,7 @@ markers:
   - {type: indent, offset: 3341, content: 　　, id: KR4d0340_krp_081-bkkind83}
   - {type: punctuation, offset: 3345, content: (, id: KR4d0340_krp_081-bkkpn84}
   - {type: variant, offset: 3345, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 3345, length: 6, name: note, id: n40}
   - {type: punctuation, offset: 3350, content: ), id: KR4d0340_krp_081-bkkpn85}
   - {type: 'kr:newline', offset: 3350, content: '
 
@@ -2055,6 +2095,7 @@ markers:
   - {type: indent, offset: 3447, content: 　　, id: KR4d0340_krp_081-bkkind91}
   - {type: substitution, offset: 3450, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20168}}
   - {type: punctuation, offset: 3452, content: (, id: KR4d0340_krp_081-bkkpn88}
+  - {type: voice, offset: 3452, length: 5, name: note, id: n41}
   - {type: punctuation, offset: 3457, content: ), id: KR4d0340_krp_081-bkkpn89}
   - {type: 'kr:newline', offset: 3457, content: '
 
@@ -2099,6 +2140,7 @@ markers:
   - {type: line-break, offset: 3566, content: '', id: KR4d0340_SBCK_081-11a04}
   - {type: indent, offset: 3566, content: 　　, id: KR4d0340_krp_081-bkkind98}
   - {type: punctuation, offset: 3568, content: (, id: KR4d0340_krp_081-bkkpn90}
+  - {type: voice, offset: 3568, length: 5, name: note, id: n42}
   - {type: punctuation, offset: 3573, content: ), id: KR4d0340_krp_081-bkkpn91}
   - {type: 'kr:newline', offset: 3573, content: '
 
@@ -2148,6 +2190,7 @@ markers:
   - {type: indent, offset: 3675, content: 　　, id: KR4d0340_krp_081-bkkind107}
   - {type: punctuation, offset: 3676, content: (, id: KR4d0340_krp_081-bkkpn92}
   - {type: variant, offset: 3676, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 3676, length: 3, name: note, id: n43}
   - {type: punctuation, offset: 3679, content: ), id: KR4d0340_krp_081-bkkpn93}
   - {type: 'kr:newline', offset: 3679, content: '
 
@@ -2210,6 +2253,7 @@ markers:
   - {type: substitution, offset: 3876, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20168}}
   - {type: punctuation, offset: 3878, content: (, id: KR4d0340_krp_081-bkkpn94}
   - {type: variant, offset: 3878, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 3878, length: 3, name: note, id: n44}
   - {type: punctuation, offset: 3881, content: ), id: KR4d0340_krp_081-bkkpn95}
   - {type: 'kr:newline', offset: 3881, content: '
 
@@ -2250,6 +2294,7 @@ markers:
   - {type: indent, offset: 3961, content: 　　, id: KR4d0340_krp_081-bkkind119}
   - {type: punctuation, offset: 3965, content: (, id: KR4d0340_krp_081-bkkpn96}
   - {type: variant, offset: 3965, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 3965, length: 3, name: note, id: n45}
   - {type: punctuation, offset: 3968, content: ), id: KR4d0340_krp_081-bkkpn97}
   - {type: 'kr:newline', offset: 3968, content: '
 
@@ -2341,6 +2386,7 @@ markers:
   - {type: substitution, offset: 4141, original: 囬, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20168}}
   - {type: punctuation, offset: 4143, content: (, id: KR4d0340_krp_081-bkkpn98}
   - {type: variant, offset: 4143, length: 1, content: 𥘉, SBCK: 􅀄}
+  - {type: voice, offset: 4143, length: 3, name: note, id: n46}
   - {type: punctuation, offset: 4146, content: ), id: KR4d0340_krp_081-bkkpn99}
   - {type: 'kr:newline', offset: 4146, content: '
 
@@ -2378,6 +2424,7 @@ markers:
   - {type: variant, offset: 4176, length: 1, content: 德, WYG: 三}
   - {type: punctuation, offset: 4177, content: (, id: KR4d0340_krp_081-bkkpn100}
   - {type: variant, offset: 4177, length: 1, content: 臣, WYG: 舎}
+  - {type: voice, offset: 4177, length: 1, name: note, id: n47}
   - {type: punctuation, offset: 4178, content: ), id: KR4d0340_krp_081-bkkpn101}
   - {type: variant, offset: 4178, length: 1, content: 荷, WYG: 但}
   - {type: variant, offset: 4179, length: 1, content: 羙, WYG: 思}
@@ -2719,6 +2766,7 @@ markers:
   - {type: variant, offset: 4653, length: 11, content: 工部侍郎辭免奏辛亥八月, WYG: 之典伏願瓣薌上格飈馭下臨援}
   - {type: variant, offset: 4656, length: 1, content: 郎, SBCK: 􅀰}
   - {type: punctuation, offset: 4660, content: (, id: KR4d0340_krp_081-bkkpn102}
+  - {type: voice, offset: 4660, length: 5, name: note, id: n48}
   - {type: punctuation, offset: 4664, content: ), id: KR4d0340_krp_081-bkkpn103}
   - {type: 'kr:newline', offset: 4664, content: '
 
@@ -2837,6 +2885,7 @@ markers:
   - {type: variant, offset: 4696, length: 1, content: 又, WYG: 而歸之跋許教一鶚廷對策友人許君孟翀奉對大廷語直屈居第七}
   - {type: variant, offset: 4698, length: 5, content: 輪對官箋注, WYG: 者壯之子曰言之不出恥躬之不逮也君䇿既痛斥清}
   - {type: punctuation, offset: 4703, content: (, id: KR4d0340_krp_081-bkkpn106}
+  - {type: voice, offset: 4703, length: 1, name: note, id: n49}
   - {type: punctuation, offset: 4704, content: ), id: KR4d0340_krp_081-bkkpn107}
   - {type: 'kr:newline', offset: 4704, content: '
 
@@ -2845,6 +2894,7 @@ markers:
   - {type: variant, offset: 4704, length: 88, content: 奏篇加以姦邪姦䛕之名臣杜門叅䟽歸田里方来束擔俟命忽承御封付下史宇之辭免工部侍郎除目令臣草不允詔臣竊見宇之當除侍郎見作次對昨守括蒼頗有惠政卑之貳卿亦不為過但陛下方躬執珪幣称秩元𣏌, WYG: ''}
   - {type: substitution, offset: 4711, original: 䛕, replacement: 諛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20226}}
   - {type: punctuation, offset: 4714, content: (, id: KR4d0340_krp_081-bkkpn108}
+  - {type: voice, offset: 4714, length: 1, name: note, id: n50}
   - {type: punctuation, offset: 4715, content: ), id: KR4d0340_krp_081-bkkpn109}
   - {type: substitution, offset: 4717, original: 叅, replacement: 參, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19566}}
   - {type: substitution, offset: 4718, original: 䟽, replacement: 疏, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19469}}
@@ -2861,6 +2911,7 @@ markers:
   - {type: line-break, offset: 4743, content: '', id: KR4d0340_SBCK_081-14b06}
   - {type: variant, offset: 4749, length: 1, content: 允, SBCK: 􅁢}
   - {type: punctuation, offset: 4751, content: (, id: KR4d0340_krp_081-bkkpn110}
+  - {type: voice, offset: 4751, length: 1, name: note, id: n51}
   - {type: punctuation, offset: 4752, content: ), id: KR4d0340_krp_081-bkkpn111}
   - {type: variant, offset: 4752, length: 1, content: 竊, SBCK: 􅀼}
   - {type: 'kr:newline', offset: 4763, content: '
@@ -2890,9 +2941,11 @@ markers:
   - {type: variant, offset: 4824, length: 1, content: 籲, SBCK: 􅈼}
   - {type: indent, offset: 4827, content: 　, id: KR4d0340_krp_081-bkkind172}
   - {type: punctuation, offset: 4832, content: (, id: KR4d0340_krp_081-bkkpn112}
+  - {type: voice, offset: 4832, length: 1, name: note, id: n52}
   - {type: punctuation, offset: 4833, content: ), id: KR4d0340_krp_081-bkkpn113}
   - {type: variant, offset: 4838, length: 10, content: 褒詞臣前攝西掖嘗論嵩, WYG: 以愧二人}
   - {type: punctuation, offset: 4840, content: (, id: KR4d0340_krp_081-bkkpn114}
+  - {type: voice, offset: 4840, length: 1, name: note, id: n53}
   - {type: punctuation, offset: 4841, content: ), id: KR4d0340_krp_081-bkkpn115}
   - {type: 'kr:newline', offset: 4841, content: '
 
@@ -2916,12 +2969,14 @@ markers:
   - {type: page-break, offset: 4878, content: '', id: KR4d0340_WYG_032-9b, image: WYG1180/WYG1180-0345d.png}
   - {type: punctuation, offset: 4879, content: (, id: KR4d0340_krp_081-bkkpn116}
   - {type: variant, offset: 4879, length: 5, content: 臣何臣詳宇, WYG: ''}
+  - {type: voice, offset: 4879, length: 1, name: note, id: n54}
   - {type: punctuation, offset: 4880, content: ), id: KR4d0340_krp_081-bkkpn117}
   - {type: 'kr:newline', offset: 4881, content: '
 
       ', id: KR4d0340_krp_081-bkkkrnewl310}
   - {type: line-break, offset: 4881, content: '', id: KR4d0340_SBCK_081-15a03}
   - {type: punctuation, offset: 4881, content: (, id: KR4d0340_krp_081-bkkpn118}
+  - {type: voice, offset: 4881, length: 1, name: note, id: n55}
   - {type: punctuation, offset: 4882, content: ), id: KR4d0340_krp_081-bkkpn119}
   - {type: variant, offset: 4885, length: 2, content: 辭免, WYG: 不敢入朝得其實矣至謂依王審知然審知據福唐致光乃居南安曷嘗遂依之乎士大夫處亂世鮮能自保緇郎璨賊至於賣國與人亦}
   - {type: variant, offset: 4888, length: 4, content: 内祠外麾, WYG: 植立於暫而改化於久者馮道相數姓不以國破君辱為戚而以官穹年髙為樂楊凝式諫父}
@@ -2947,6 +3002,7 @@ markers:
   - {type: variant, offset: 4922, length: 1, content: 郡, WYG: 李白二杜牧一後題慶厯五年季冬卄有九日甘棠院飲散偶作新字是嵗公年三十五}
   - {type: variant, offset: 4924, length: 25, content: 老其才徐加進用末晚臣以職守所係昧死上於雷霆之威所有, WYG: 右正言直史館知福州初疑甘棠院在何處而嵗除}
   - {type: punctuation, offset: 4933, content: (, id: KR4d0340_krp_081-bkkpn120}
+  - {type: voice, offset: 4933, length: 1, name: note, id: n56}
   - {type: punctuation, offset: 4934, content: ), id: KR4d0340_krp_081-bkkpn121}
   - {type: 'kr:newline', offset: 4940, content: '
 
@@ -2964,6 +3020,7 @@ markers:
   - {type: line-break, offset: 4962, content: '', id: KR4d0340_SBCK_081-15a08}
   - {type: indent, offset: 4962, content: 　　, id: KR4d0340_krp_081-bkkind173}
   - {type: punctuation, offset: 4965, content: (, id: KR4d0340_krp_081-bkkpn122}
+  - {type: voice, offset: 4965, length: 6, name: note, id: n57}
   - {type: punctuation, offset: 4970, content: ), id: KR4d0340_krp_081-bkkpn123}
   - {type: 'kr:newline', offset: 4970, content: '
 
@@ -3011,6 +3068,7 @@ markers:
       ', id: KR4d0340_krp_081-bkkkrnewl317}
   - {type: line-break, offset: 4990, content: '', id: KR4d0340_SBCK_081-15a10}
   - {type: punctuation, offset: 4990, content: (, id: KR4d0340_krp_081-bkkpn126}
+  - {type: voice, offset: 4990, length: 1, name: note, id: n58}
   - {type: punctuation, offset: 4991, content: ), id: KR4d0340_krp_081-bkkpn127}
   - {type: variant, offset: 4995, length: 1, content: 辭, WYG: 配蘇嶠季其家有處士夫妻像野逸如生凡集所載與巻内物色皆合騎牛者四㜑作詩送樸赴召者也跋石虎禮佛圖石氏自勒已敬重澄公至虎尤加崇奉澄公坐磐石假寐一人合爪致恭旁二雛一持香合一持巾􅍤立其後勒至是老矣合爪者當是季龍二雛當是宣韜兄弟虎罪當萬段果有佛教必墮惡趣猶欲求福田利益乎想見入山作禮時祼尸抱橋柱同氣相夷滅境界歴歴在澄公目中矣此畫乃夾漈公舊物聊存之跋明皇聴􅅇圖張祐所謂閒把寧王玉􅅇吹者虢韓兩姨也安敢當御榻而坐乎此背面横篴三郎曲肱而聴綽約執板其傍而節之者其為玉環無疑也後村集巻三十二欽定四庫全書後村集卷三十三宋劉克莊撰祭文祭趙仲白文烏呼仲白有馳騁當世之志而欲行輒躓有蕭㪚出塵之韻而欲隠不遂身居㕓市而健羡泉石家無米鹽而喜談}
   - {type: page-break, offset: 4995, content: '', id: KR4d0340_WYG_032-22a, image: WYG1180/WYG1180-0352a.png}
@@ -3040,6 +3098,7 @@ markers:
   - {type: page-break, offset: 5002, content: '', id: KR4d0340_WYG_033-9b, image: WYG1180/WYG1180-0357d.png}
   - {type: page-break, offset: 5002, content: '', id: KR4d0340_WYG_033-10a, image: WYG1180/WYG1180-0358a.png}
   - {type: page-break, offset: 5002, content: '', id: KR4d0340_WYG_033-10b, image: WYG1180/WYG1180-0358b.png}
+  - {type: voice, offset: 5002, length: 1, name: note, id: n59}
   - {type: punctuation, offset: 5003, content: ), id: KR4d0340_krp_081-bkkpn129}
   - {type: variant, offset: 5003, length: 0, content: '', WYG: 之事業靖康使臣之節誼與公論諫之精忠出處之大致信前後之相輝亦今古之鮮儷初權臣之用兵公奉使}
   - {type: page-break, offset: 5003, content: '', id: KR4d0340_WYG_033-11a, image: WYG1180/WYG1180-0358c.png}
@@ -3072,6 +3131,7 @@ markers:
   - {type: line-break, offset: 5045, content: '', id: KR4d0340_SBCK_081-15b03}
   - {type: indent, offset: 5045, content: 　　, id: KR4d0340_krp_081-bkkind175}
   - {type: punctuation, offset: 5049, content: (, id: KR4d0340_krp_081-bkkpn130}
+  - {type: voice, offset: 5049, length: 6, name: note, id: n60}
   - {type: variant, offset: 5051, length: 6, content: 十三日臣愚惷, WYG: 即之而甚易率禮如拘臨事如悸執謙如虛持敬如畏發於方寸塞於天地烏呼衣冠禮樂之所宗典刑文獻之所寄社稷生靈之所属消長治忽之所繫方龜吸而鶴峙忽山頽而星墜烏呼悲夫我昔狂簡公獨賞異每呼以忘年之友欲養為有用之器既磨礱其麤鄙亦發藥其昏憒及夫晚節奉詔引類公剡四人我忝一士遺言在耳遺書在笥公今已矣拊膺反袂痛故老之凋盡悼餘生之淪棄烏呼古之人古之人或殺身穿冢以殉死或踰境越邑而赴義今為五斗米之役坐阻一束芻之酹呼天}
   - {type: page-break, offset: 5051, content: '', id: KR4d0340_WYG_033-12b, image: WYG1180/WYG1180-0359b.png}
   - {type: page-break, offset: 5051, content: '', id: KR4d0340_WYG_033-13a, image: WYG1180/WYG1180-0359c.png}
@@ -3694,6 +3754,7 @@ markers:
   - {type: line-break, offset: 6262, content: '', id: KR4d0340_SBCK_081-18b09}
   - {type: variant, offset: 6264, length: 32, content: 顧使陸沉於小使臣廣南監當忱爲可惜某等窃見本朝雖崇尚理斈然以文字取, WYG: 幾何}
   - {type: punctuation, offset: 6271, content: (, id: KR4d0340_krp_081-bkkpn134}
+  - {type: voice, offset: 6271, length: 1, name: note, id: n61}
   - {type: punctuation, offset: 6272, content: ), id: KR4d0340_krp_081-bkkpn135}
   - {type: variant, offset: 6274, length: 1, content: 監, SBCK: 􅁥}
   - {type: substitution, offset: 6277, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
@@ -4288,6 +4349,7 @@ markers:
   - {type: line-break, offset: 6850, content: '', id: KR4d0340_SBCK_081-20b02}
   - {type: punctuation, offset: 6851, content: (, id: KR4d0340_krp_081-bkkpn136}
   - {type: variant, offset: 6851, length: 8, content: 臣輔治一門近刋行, WYG: 每備西北不知其禍在}
+  - {type: voice, offset: 6851, length: 1, name: note, id: n62}
   - {type: punctuation, offset: 6852, content: ), id: KR4d0340_krp_081-bkkpn137}
   - {type: variant, offset: 6860, length: 62, content: 三山者議論祥粹體用該貫後有作者不能加矣薛山長此作亦可以輔真公之書當聖王崇儒右文士有片言寸善兼收並取今薛據二書有益學者委有可嘉, WYG: 東南}
   - {type: 'kr:newline', offset: 6870, content: '
@@ -4333,4 +4395,4 @@ markers:
 
       ', id: KR4d0340_krp_081-bkkkrnewl439}
   back: []
-hash: sha256:1c4ebab91845b1840386832b4658c5d7fe81fe188da22b0659f9f0438b97278c
+hash: sha256:2bba92dfe086b77c251509b44309d816c0ca9234e5ae4bb620a178ec4df89a5f
